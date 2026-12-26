@@ -1,0 +1,1 @@
+# izinli-konum-web
